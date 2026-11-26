@@ -1,0 +1,19 @@
+subject,task,due_date,estimated_hours,priority,completed,notes
+Biology,Cell structure diagram,2026-12-01,1.5,high,false,Label the organelles and add a short function for each.
+History,Industrial Revolution reading notes,2026-12-02,2,medium,false,Use the class chapter and list three causes.
+Mathematics,Quadratic equations practice,2026-12-03,1.5,high,false,Complete the odd-numbered practice questions.
+English,Compare two characters,2026-12-04,2,medium,false,Use one quotation for each character.
+Chemistry,Atomic structure quiz review,2026-12-05,1,high,false,Review electron shells and isotope notation.
+Geography,River processes flash cards,2026-12-06,1,low,false,Define erosion transport and deposition.
+Biology,Photosynthesis summary,2026-12-08,1.5,medium,false,Explain the inputs outputs and limiting factors.
+Mathematics,Linear graphs worksheet,2026-12-09,2,medium,false,Show the working for each graph.
+History,Primary source analysis,2026-12-10,1.5,high,false,Identify the source context and one limitation.
+English,Persuasive paragraph draft,2026-12-11,1.5,medium,false,Make one clear claim and support it with evidence.
+Physics,Forces and motion problems,2026-12-12,2,high,false,Include units in every final answer.
+Geography,Map skills practice,2026-12-13,1,medium,false,Practice scale direction and grid references.
+Chemistry,Mixtures separation notes,2026-12-14,1.5,low,false,Choose a separation method for each mixture.
+Biology,Human body systems review,2026-12-15,2,medium,false,Make a one-page comparison table.
+Mathematics,Probability mixed questions,2026-12-16,1.5,high,false,Check that probabilities stay between zero and one.
+Physics,Energy transfer concept map,2026-12-17,1,low,false,Include useful and wasted energy.
+History,Historical argument outline,2026-12-19,2,high,false,Write a thesis and three supporting points.
+English,Reading journal reflection,2026-12-20,1,low,true,Completed sample task for testing completed-task filtering.
